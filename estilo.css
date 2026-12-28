@@ -1,0 +1,6 @@
+:root { color-scheme: light dark; }
+body { margin: 0; font: 1.05rem/1.65 system-ui, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+h1 { line-height: 1.2; border-bottom: 4px solid #ffb81c; padding-bottom: .6rem; }
+h2 { margin-top: 2rem; font-size: 1.2rem; }
+.fecha { opacity: .75; }
